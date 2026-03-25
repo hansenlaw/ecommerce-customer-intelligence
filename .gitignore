@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+*.ipynb
+.claude/
+PPT/
+*.zip
+NOTION_PAGE.md
+WALKTHROUGH.md

@@ -1,0 +1,5 @@
+churn_risk_tier,Customers,Avg_CLV,Avg_Recency_Days,Avg_Orders,Revenue_at_Risk
+Low Risk,1,52061.1,14.0,327.0,52061.1
+Medium Risk,1823,10880.2,105.5,4.9,19834525.9
+High Risk,12257,4585.9,168.7,2.2,56209836.2
+Critical,16475,3218.3,271.1,1.7,53021259.9
